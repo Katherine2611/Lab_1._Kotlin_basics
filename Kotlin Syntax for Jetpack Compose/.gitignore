@@ -1,0 +1,11 @@
+# IntelliJ IDEA
+.idea/
+*.iml
+
+# Build-папки
+/build
+/out
+
+# Системні файли
+.DS_Store
+Thumbs.db
